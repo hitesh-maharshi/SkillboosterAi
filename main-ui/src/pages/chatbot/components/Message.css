@@ -1,0 +1,143 @@
+.message-wrapper {
+  display: flex;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.message-wrapper.user {
+  justify-content: flex-end;
+}
+
+.message-content-container {
+  display: flex;
+  max-width: 85%;
+  gap: 1rem;
+}
+
+.user .message-content-container {
+  flex-direction: row-reverse;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--border-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.user-avatar {
+  background: var(--gradient-primary);
+  color: white;
+}
+
+.bot-avatar {
+  background: var(--gradient-accent);
+  color: white;
+  border: 1px solid var(--glass-border);
+}
+
+.message-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-width: 100%;
+}
+
+.sender-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+.user .sender-name {
+  text-align: right;
+}
+
+.content {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 1rem 1.25rem;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow-wrap: anywhere;
+}
+
+.user .content {
+  background: rgba(99, 102, 241, 0.1);
+  border-color: rgba(99, 102, 241, 0.2);
+  border-bottom-right-radius: 4px;
+}
+
+.assistant .content {
+  border-bottom-left-radius: 4px;
+}
+
+.content p {
+  margin-bottom: 0.875rem;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}
+
+.content code {
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 0.2rem 0.4rem;
+  border-radius: var(--border-radius-sm);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9em;
+  color: var(--accent-tertiary);
+  border: 1px solid var(--glass-border);
+}
+
+.content pre {
+  margin: 1rem 0;
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--glass-border);
+  overflow: hidden;
+}
+
+.content pre code {
+  background-color: transparent;
+  padding: 0;
+  border: none;
+  color: inherit;
+}
+
+.content ul, .content ol {
+  margin-bottom: 0.875rem;
+  padding-left: 1.5rem;
+}
+
+.content li {
+  margin-bottom: 0.25rem;
+}
+
+.content a {
+  color: var(--accent-tertiary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.content a:hover {
+  text-decoration: underline;
+  color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+  .message-content-container {
+    max-width: 95%;
+    gap: 0.75rem;
+  }
+}

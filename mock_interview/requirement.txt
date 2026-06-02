@@ -1,0 +1,7 @@
+langchain
+langchain-community 
+pydantic
+fastapi
+uvicorn
+langchain-openai
+py-eureka-client
